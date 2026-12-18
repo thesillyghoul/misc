@@ -1,5 +1,5 @@
-cmd := $(strip $(firstword $(ARGS)))
-opt := $(strip $(wordlist 2, $(words $(ARGS)), $(ARGS)))
+cmd := $(strip $(firstword $(arg)))
+opt := $(strip $(wordlist 2, $(words $(arg)), $(arg)))
 
 include cmd/lib.mk
 include cmd/tmp.mk
